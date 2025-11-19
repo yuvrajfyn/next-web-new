@@ -1,4 +1,3 @@
-import { NEXT_PUBLIC_API_BASE_URL } from "@/config/environment";
 import { TenantResponse } from "@/services/types";
 
 export const fetchTenantColorsFromApi = async (
@@ -7,7 +6,7 @@ export const fetchTenantColorsFromApi = async (
   //   const token = cookies().get("accessTokenFyn")?.value;
 
   const res = await fetch(
-    `${NEXT_PUBLIC_API_BASE_URL}/api/tenants/color/${tenantSub}`,
+    `https://next-web-new.vercel.app/api/tenants/color/${tenantSub}`,
     {
       method: "GET",
       headers: {
