@@ -1,0 +1,16 @@
+{
+  "NoData": "यहां कोई डेटा नहीं है",
+  "first": "यह पहला है",
+  "second": "यह दूसरी बात है",
+  "beautiful": "सुंदर",
+  "ThemeConfig": "थीम कॉन्फ़िग",
+  "DarkMode": "डार्क मोड",
+  "SwitchToDark": "थीम को डार्क मोड पर स्विच करें",
+  "TryAgain": "पुनः प्रयास करें",
+  "SomethingWentWrong": "कुछ गलत हो गया",
+  "Language": "भाषा",
+  "SelectLanguage": "पसंदीदा भाषा",
+  "WelcomeBack": "वापसी पर स्वागत है!",
+  "PleaseEnterCred": "कृपया साइन इन करने के लिए अपने क्रेडेंशियल दर्ज करें!",
+  "DataNotAvailable": "डेटा उपलब्ध नहीं"
+}
